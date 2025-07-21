@@ -30,7 +30,7 @@ class HomeController extends Controller
             ['tab_title' => trans('front/home.new_arrival'), 'products' => $newArrivals],
         ];
 
-        $news = ArticleRepo::getInstance()->getLatestArticles();
+        $news = ArticleRepo::getInstance()->getLatestArticles(8);
         $data = [
             'slideshow'       => HomeRepo::getInstance()->getSlideShow(),
             'tab_products'    => $tabProducts,
