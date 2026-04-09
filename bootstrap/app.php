@@ -76,7 +76,7 @@ return Application::configure(basePath: dirname(__DIR__))
 
             if (! $request->is('api/*')) {
                 try {
-                    return response()->view('errors.404', [], 404);
+                    return response()->view('errors.404', [], 410);
                 } catch (Exception $exception) {
                     return null;
                 }
